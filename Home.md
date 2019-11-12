@@ -1,7 +1,7 @@
 # linux笔记本
 ## 基础
-* cd ： cd /opt //进入该目录
-* mkdir ： mkdir demo //创建文件夹
+* 进入该目录 : cd /opt 
+* 创建文件夹 : mkdir demo 
 
 ## 界面
 * 查看默认的target，执行：
