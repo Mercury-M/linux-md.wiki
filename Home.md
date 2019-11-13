@@ -14,3 +14,9 @@ systemctl set-default multi-user.target
 * 开机以图形界面启动，执行：
 systemctl set-default graphical.target
 
+## dockedr 
+安装docker : yum install docker
+关闭docker : systemctl stop docker
+开机启动docker : systemctl enable docker
+启动docker : systemctl start docker
+
