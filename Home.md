@@ -2,6 +2,7 @@
 ## 基础
 * 进入该目录 : cd /opt 
 * 创建文件夹 : mkdir demo 
+* 安装软件 ： yum -y
 
 ## 界面
 * 查看默认的target，执行：
