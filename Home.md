@@ -15,6 +15,7 @@ systemctl set-default multi-user.target
 systemctl set-default graphical.target
 
 ## docker
+### 安装后注意报错修改/etc/syscofig/docker OPTIONS='--selinux-enabled=false --log-driver=journald
 * 安装docker : yum install docker
 * 关闭docker : systemctl stop docker
 * 开机启动docker : systemctl enable docker
