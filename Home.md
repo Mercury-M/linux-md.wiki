@@ -1,4 +1,4 @@
-# linux笔记本
+# linux笔记本(centos 7)
 ## 基础
 * 进入该目录 : cd /opt 
 * 创建文件夹 : mkdir demo 
