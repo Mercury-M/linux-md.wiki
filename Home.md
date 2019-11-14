@@ -21,3 +21,6 @@ systemctl set-default graphical.target
 * 开机启动docker : systemctl enable docker
 * 启动docker : systemctl start docker
 
+##网卡
+位置 ： /etc/sysconfig/network-scripts
+
