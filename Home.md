@@ -5,6 +5,8 @@
 * 安装软件 : yum -y
 * 进程管理 : ps -aux
 * 强制关闭进程 : kill -9 id
+* 查看端口 ：netstat -anp |grep 8080
+* 查看cpu : top
 
 ## 界面
 * 查看默认的target，执行：
