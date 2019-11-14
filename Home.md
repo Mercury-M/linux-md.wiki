@@ -7,6 +7,8 @@
 * 强制关闭进程 : kill -9 id
 * 查看端口 ：netstat -anp |grep 8080
 * 查看cpu : top
+* 设置时间 : timedatectl set-timezone Asia/Shanghai
+* 修改主机名 : hostnamectl set-hostname master
 
 ## 界面
 * 查看默认的target，执行：
