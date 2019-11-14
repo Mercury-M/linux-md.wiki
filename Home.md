@@ -26,3 +26,6 @@ systemctl set-default graphical.target
 ## 网卡
 位置 ： /etc/sysconfig/network-scripts
 
+## SSH
+防超时 : /etc/ssh/sshd_config 添加ServerAliveInterval 60
+
