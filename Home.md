@@ -56,6 +56,7 @@ ServerAliveCountMax 3  ＃client发出请求后，服务器端没有响应得次
 * 修改kubelet设置使用cgroupfs : sed -i "s/cgroup-driver=systemd/cgroup-driver=cgroupfs/g" /etc/systemd/system/kubelet.service.d/10-kubeadm.conf
 * 重启daemon : systemctl daemon-reload
 * 重启kubelet : systemctl restart kubelet
-
+* 关闭swap : swapoff -a
+* swap一行注释 : vi /etc/fstab
 
 
