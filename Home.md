@@ -44,3 +44,8 @@ ServerAliveCountMax 3  ＃client发出请求后，服务器端没有响应得次
 * 开机不启动防护墙 ：systemctl disable firewalld
 * 关闭防火墙 : systemctl stop firewalld
 
+## SELinux
+(Security-Enhanced Linux,安全增强型,它是一个 Linux 内核模块，也是 Linux 的一个安全子系统) 
+* sed -i 's/SELINUX=enforcing/SELINUX-disabled/g' /etc/selinux/config
+* setenforce 0
+
