@@ -41,6 +41,6 @@ ServerAliveInterval 60 ＃client每隔60秒发送一次请求给server，然后s
 ServerAliveCountMax 3  ＃client发出请求后，服务器端没有响应得次数达到3，就自动断开连接，正常情况下，server不会不响应
 
 ## 防火墙
-开机不启动防护墙 ：systemctl disable firewalld
-关闭防火墙 : systemctl stop firewalld
+* 开机不启动防护墙 ：systemctl disable firewalld
+* 关闭防火墙 : systemctl stop firewalld
 
