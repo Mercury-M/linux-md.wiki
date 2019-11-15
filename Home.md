@@ -28,6 +28,9 @@ systemctl set-default graphical.target
 * 关闭docker : systemctl stop docker
 * 开机启动docker : systemctl enable docker
 * 启动docker : systemctl start docker
+* 添加国内镜像地址 : cat << EOF > /etc/docker/daemon.json
+{"insecure-registries":["registry-agan :5000","https://omp33sOg.mirror.aliyuncs.com"]}
+EOF
 
 ## 网卡
 位置 ： /etc/sysconfig/network-scripts
