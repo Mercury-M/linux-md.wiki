@@ -51,3 +51,9 @@ ServerAliveCountMax 3  ＃client发出请求后，服务器端没有响应得次
 * sed -i 's/SELINUX=enforcing/SELINUX-disabled/g' /etc/selinux/config
 * setenforce 0
 
+## k8s安装
+* 安装本地k8s rpm : yum install local *.rpm
+* 修改kubelet设置使用cgroupfs : sed -i "s/cgroup-driver=systemd/cgroup-driver=cgroupfs/g" /etc/systemd/system/kubelet.service.d/10-kubeadm.conf
+
+
+
