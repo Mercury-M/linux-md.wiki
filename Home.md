@@ -2,6 +2,8 @@
 ## 基础
 * 进入该目录 : cd /opt 
 * 创建文件夹 : mkdir demo 
+* 复制文件 : cp
+* 远程复制 : scp -r(文件)
 * 安装软件 : yum -y
 * 进程管理 : ps -aux
 * 强制关闭进程 : kill -9 id
